@@ -26,6 +26,7 @@
 #define OMEGA_H_INCLUDED
 
 #include <algorithm>
+#include <cstdint>
 
 /**
  * Useful approximations for evaluating the Wright Omega function.
